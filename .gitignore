@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/coverage/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+appsettings.Local.json
+.DS_Store
+Thumbs.db
